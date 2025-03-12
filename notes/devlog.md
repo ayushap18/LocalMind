@@ -3,3 +3,4 @@ Session 497: tested feature 25, result OK
 Session 654: tested feature 15, result OK
 Session 199: tested feature 11, result OK
 Session 576: tested feature 23, result OK
+Session 599: tested feature 20, result OK
