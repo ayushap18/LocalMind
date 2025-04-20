@@ -7,3 +7,4 @@ Session 599: tested feature 20, result OK
 Session 995: tested feature 3, result OK
 Session 568: tested feature 26, result OK
 Session 556: tested feature 20, result OK
+Session 678: tested feature 26, result OK
