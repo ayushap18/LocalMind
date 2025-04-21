@@ -8,3 +8,4 @@ Session 995: tested feature 3, result OK
 Session 568: tested feature 26, result OK
 Session 556: tested feature 20, result OK
 Session 678: tested feature 26, result OK
+Session 36: tested feature 17, result OK
