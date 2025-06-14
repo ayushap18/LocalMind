@@ -8,3 +8,4 @@
 - [ ] Task 267: optimize function 46
 - [ ] Task 598: optimize function 10
 - [ ] Task 409: optimize function 29
+- [ ] Task 292: optimize function 17
