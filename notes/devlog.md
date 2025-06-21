@@ -13,3 +13,4 @@ Session 726: tested feature 23, result OK
 Session 625: tested feature 27, result OK
 Session 108: tested feature 23, result OK
 Session 913: tested feature 16, result OK
+Session 153: tested feature 9, result OK
