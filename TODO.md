@@ -13,3 +13,4 @@
 - [ ] Task 395: optimize function 14
 - [ ] Task 527: optimize function 24
 - [ ] Task 146: optimize function 26
+- [ ] Task 906: optimize function 31
