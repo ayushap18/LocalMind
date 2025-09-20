@@ -15,3 +15,4 @@ Session 108: tested feature 23, result OK
 Session 913: tested feature 16, result OK
 Session 153: tested feature 9, result OK
 Session 127: tested feature 5, result OK
+Session 339: tested feature 2, result OK
