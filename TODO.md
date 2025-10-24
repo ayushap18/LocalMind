@@ -17,3 +17,4 @@
 - [ ] Task 509: optimize function 45
 - [ ] Task 585: optimize function 44
 - [ ] Task 201: optimize function 49
+- [ ] Task 23: optimize function 25
