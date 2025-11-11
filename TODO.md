@@ -18,3 +18,4 @@
 - [ ] Task 585: optimize function 44
 - [ ] Task 201: optimize function 49
 - [ ] Task 23: optimize function 25
+- [ ] Task 897: optimize function 36
