@@ -21,3 +21,4 @@ Session 994: tested feature 24, result OK
 Session 230: tested feature 24, result OK
 Session 128: tested feature 9, result OK
 Session 558: tested feature 24, result OK
+Session 800: tested feature 16, result OK
