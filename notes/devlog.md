@@ -24,3 +24,4 @@ Session 558: tested feature 24, result OK
 Session 800: tested feature 16, result OK
 Session 91: tested feature 6, result OK
 Session 316: tested feature 28, result OK
+Session 444: tested feature 12, result OK
