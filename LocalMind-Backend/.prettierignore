@@ -1,3 +1,31 @@
-# Ignore artifacts:
+# Dependencies
+node_modules
+pnpm-lock.yaml
+package-lock.json
+
+# Build outputs
+dist
 build
 coverage
+.nyc_output
+
+# Logs
+*.log
+logs
+
+# Environment files
+.env
+.env.local
+
+# Cache
+.cache
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode
+.idea
+
+# Git
+.git
