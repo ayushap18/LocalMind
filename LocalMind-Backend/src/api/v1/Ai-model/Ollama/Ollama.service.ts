@@ -1,8 +1,11 @@
 import { OllamaEmbeddings, Ollama } from '@langchain/ollama'
 import AiTemplate from '../../../../Template/v1/Ai.template'
+import Logger from '../../../../utils/Logger.utils'
+
+const logger = Logger.create('OllamaService')
 
 class OllamaService {
-  public async getVector(data: any): Promise<number[] | undefined> {
+  public async getVector(data: string[]): Promise<number[] | undefined> {
     try {
       const embeddings = new OllamaEmbeddings({
         model: 'koill/sentence-transformers:paraphrase-multilingual-minilm-l12-v2',
@@ -11,11 +14,12 @@ class OllamaService {
       })
 
       const vector = await embeddings.embedDocuments(data)
-      console.log('vector', vector)
+      logger.debug('Vector embeddings generated', { dimensions: vector[0]?.length })
 
       return vector[0]
-    } catch (error: any) {
-      throw new Error(error.message || 'Failed to fetch embeddings')
+    } catch (error: unknown) {
+      const errorMessage = error instanceof Error ? error.message : 'Failed to fetch embeddings'
+      throw new Error(errorMessage)
     }
   }
 
@@ -37,10 +41,18 @@ class OllamaService {
 
       const result = await ollama.invoke(formattedPrompt)
 
-      console.log('Ollama response:', result)
-      return JSON.parse(result)
-    } catch (error: any) {
-      throw new Error(error.message || 'Failed to generate text')
+      logger.debug('Ollama response generated', { model, responseLength: result?.length })
+
+      // Safe JSON parsing with error handling
+      try {
+        return JSON.parse(result)
+      } catch {
+        // If not valid JSON, return the raw result
+        return result
+      }
+    } catch (error: unknown) {
+      const errorMessage = error instanceof Error ? error.message : 'Failed to generate text'
+      throw new Error(errorMessage)
     }
   }
 }

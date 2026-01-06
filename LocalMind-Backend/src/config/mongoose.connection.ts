@@ -1,5 +1,8 @@
 import mongoose from 'mongoose'
 import { env } from '../constant/env.constant'
+import Logger from '../utils/Logger.utils'
+
+const logger = Logger.create('MongoDB')
 
 const mongooseConection = () => {
   mongoose
@@ -7,10 +10,10 @@ const mongooseConection = () => {
       serverSelectionTimeoutMS: 5000,
     })
     .then(() => {
-      console.log('Mongoose Connection.')
+      logger.dbConnected()
     })
     .catch((err) => {
-      console.log(err)
+      logger.dbError(err)
       setTimeout(mongooseConection, 5000)
     })
 }

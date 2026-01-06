@@ -1,6 +1,9 @@
 import { env } from './constant/env.constant'
 import mongooseConection from './config/mongoose.connection'
 import app from './routes/app'
+import Logger from './utils/Logger.utils'
+
+const logger = Logger.create('Server')
 
 const PORT = Number(env.PORT) || 3000
 const APP_ENV = env.APP_ENV || 'development'
@@ -12,13 +15,13 @@ app.get('/', async (_req, res) => {
 })
 
 app.listen(PORT, HOST, () => {
-  console.log(`🚀 Server running in ${APP_ENV} mode at http://${HOST}:${PORT}`)
+  logger.serverStarted(PORT, APP_ENV)
 
   mongooseConection()
 
   if (APP_ENV === 'development') {
-    console.log('🔒 Local-only access enabled (via localhost)')
+    logger.info('🔒 Local-only access enabled (via localhost)')
   } else {
-    console.log('🌍 Production mode — server is exposed externally')
+    logger.info('🌍 Production mode — server is exposed externally')
   }
 })
