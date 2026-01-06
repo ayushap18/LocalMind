@@ -6,6 +6,7 @@
 
 **LocalMind** is a production-grade, open-source AI platform designed to bridge the gap between private local LLMs and powerful cloud intelligence.
 
+[![ECWoC 2026](https://img.shields.io/badge/ECWoC-2026-orange?style=for-the-badge&logo=opensourceinitiative)](https://code.elitecoders.xyz)
 [![GitHub Stars](https://img.shields.io/github/stars/NexGenStudioDev/LocalMind?style=for-the-badge&logo=github&color=FFD700)](https://github.com/NexGenStudioDev/LocalMind/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
