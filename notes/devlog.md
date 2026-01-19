@@ -26,3 +26,4 @@ Session 91: tested feature 6, result OK
 Session 316: tested feature 28, result OK
 Session 444: tested feature 12, result OK
 Session 752: tested feature 27, result OK
+Session 361: tested feature 20, result OK
