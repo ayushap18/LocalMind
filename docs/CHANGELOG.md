@@ -13,3 +13,4 @@
 - Update 5147: improved module 32
 - Update 2380: improved module 7
 - Update 14174: improved module 9
+- Update 11746: improved module 15
